@@ -24,6 +24,9 @@ def _generate_pdf(ctx, name, src, deps):
     env = {
         # Prevents `fontconfig` complaining about unwritable cache dir.
         "HOME": "/tmp",
+        # Bazel clears the locale. Without a UTF-8 one, LilyPond prints some
+        # non-ASCII text in embedded Scheme as question marks.
+        "LC_ALL": "C.UTF-8",
     }
 
     inputs = [src]
