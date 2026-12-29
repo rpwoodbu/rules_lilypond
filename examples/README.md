@@ -53,9 +53,6 @@ bazel build //examples/cues
 
 [See the result.](https://rpwoodbu.github.io/rules_lilypond/cues.pdf)
 
-The [publish-examples workflow](../.github/workflows/publish-examples.yml)
-publishes the PDF to GitHub Pages when changes are pushed to `main`.
-
 ## Transposition
 
 The same trumpet part, written in C, can be used for both C and B-flat trumpet
